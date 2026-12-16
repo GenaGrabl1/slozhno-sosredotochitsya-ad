@@ -122,7 +122,7 @@
 .header .page-title {
   grid-row: 2;
   inline-size: 100%;
-  margin-inline-start: -2px;
+  margin-inline-start: -10px;
 }
 
 .shadow-decor {
@@ -142,6 +142,7 @@
   display: grid;
   gap: var(--section-gap);
   padding: 40px var(--page-gutter);
+  background-color: var(--background-color);
 }
 
 .section {
@@ -254,6 +255,7 @@
     grid-column: 1 / -1;
     grid-row: 2;
     inline-size: max-content;
+    margin-inline-start: -20px;
     font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
   }
 
