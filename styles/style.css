@@ -15,7 +15,6 @@
   position: relative;
   display: grid;
   min-block-size: 668px;
-  block-size: 100vh;
   block-size: 100svh;
   padding: var(--page-gutter);
 }
@@ -122,7 +121,7 @@
 
 .header .page-title {
   grid-row: 2;
-  inline-size: max-content;
+  inline-size: 100%;
   margin-inline-start: -2px;
 }
 
@@ -254,6 +253,7 @@
   .header .page-title {
     grid-column: 1 / -1;
     grid-row: 2;
+    inline-size: max-content;
     font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
   }
 
