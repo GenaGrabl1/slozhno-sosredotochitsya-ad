@@ -17,6 +17,10 @@
   min-block-size: 668px;
   block-size: 100svh;
   padding: var(--page-gutter);
+  background-image: var(--background-image);
+  background-position: center;
+  background-attachment: fixed;
+  background-size: cover;
 }
 
 .decorated-zone::before,
