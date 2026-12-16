@@ -17,10 +17,6 @@
   min-block-size: 668px;
   block-size: 100svh;
   padding: var(--page-gutter);
-  background-image: var(--background-image);
-  background-position: center;
-  background-attachment: fixed;
-  background-size: cover;
 }
 
 .decorated-zone::before,
@@ -130,7 +126,7 @@
 }
 
 .shadow-decor {
-  text-shadow: 2px 2px 0 var(--title-shadow);
+  text-shadow: 4px 4px 0 var(--title-shadow);
 }
 
 .header__title {
